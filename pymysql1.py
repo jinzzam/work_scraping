@@ -3,7 +3,7 @@ import pymysql
 conn = pymysql.connect(host='localhost',
                 user='bts',
                 passwd='1234',
-                charset='UTF=8')
+                charset='utf8')
 
 with conn:
     with conn.cursor() as cur:

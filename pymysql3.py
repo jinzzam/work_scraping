@@ -1,0 +1,11 @@
+import pymysql
+
+conn = pymysql.connect(host='localhost',
+                user='bts',
+                passwd='1234',
+                charset='utf8')
+
+with conn:
+    with conn.cursor() as cur:
+        cur.execute('DROP DATABASE atom')
+        conn.commit()
